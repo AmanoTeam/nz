@@ -646,14 +646,16 @@ if (NOUZEN_LTO)
 	endif()
 endif()
 
+find_package(Threads REQUIRED)
+
 target_link_libraries(
 	nz
 	PRIVATE
 	libcurl_static
 	archive_static
 	m
-	pthread
-	dl
+	Threads::Threads
+	${CMAKE_DL_LIBS}
 )
 
 if (NOT WIN32)
