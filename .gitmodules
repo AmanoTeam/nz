@@ -15,7 +15,7 @@
 	url = https://github.com/tukaani-project/xz
 [submodule "submodules/zlib"]
 	path = submodules/zlib
-	url = https://github.com/madler/zlib
+	url = https://github.com/zlib-ng/zlib-ng
 [submodule "submodules/zstd"]
 	path = submodules/zstd
 	url = https://github.com/facebook/zstd
